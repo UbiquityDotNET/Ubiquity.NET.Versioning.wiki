@@ -1,0 +1,1 @@
+Copyright ©️ 2025 Ubiquity.NET contributors, ALL RIGHTS RESRERVED
